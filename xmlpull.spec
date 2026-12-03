@@ -1,10 +1,10 @@
 Name:		xmlpull
 Version:	1.1.3.4c
-Release:	1
+Release:	2
 Summary:	XML pull parser API
 Group:		Development/Java
 License:	Public Domain
-URL:		http://www.xmlpull.org/
+URL:		https://www.xmlpull.org/
 # Author git tree at the 1.1.3.4c API. The tree also ships prebuilt
 # junit and sax jars under lib/. Those are removed from this archive.
 %global commit abeaa4aa87b2625af70c32f658f44e11355fe568
